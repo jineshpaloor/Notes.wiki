@@ -15,6 +15,15 @@ do dbpath=/etc/mongodb/data
   $ bin/mongod --config bin/mongodb.config
   
 Error Handling:
+===============
+    * Remove lock files: sudo rm /etc/mongodb/data/mongod.lock
+    * bin/mongod --repair
 
-1) Remove lock files: sudo rm /etc/mongodb/data/mongod.lock
-2) bin/mongod --repair
+MONGODB Console
+==============
+    ➜  mongodb-linux-i686-2.2.3  bin/mongo
+    MongoDB shell version: 2.2.3
+    connecting to: test
+    > use nodetest1
+    switched to db nodetest1
+    > 
